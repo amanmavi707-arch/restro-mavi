@@ -1,16 +1,73 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Restro – Restaurant Website
 
-Currently, two official plugins are available:
+A modern and responsive restaurant website developed using React.js and Tailwind CSS, featuring a clean user interface and well-structured frontend design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+**[View Live Website](https://restro-mavi.vercel.app)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**[GitHub Repository](https://github.com/amanmavi707-arch/restro-mavi)**
 
-## Expanding the Oxlint configuration
+## Project Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Restro is a frontend web development project focused on building a modern restaurant website with a responsive layout and clean visual design.
+
+The project demonstrates practical implementation of React components, reusable UI elements, and Tailwind CSS for creating a consistent user experience across different screen sizes.
+
+## Technologies Used
+
+- **React.js** – Component-based frontend development
+- **JavaScript** – Application logic
+- **Tailwind CSS** – Responsive styling and UI design
+- **Vite** – Development and build tooling
+- **Vercel** – Application deployment
+
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/amanmavi707-arch/restro-mavi.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd restro-mavi
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+The application will be available at:
+
+`http://localhost:5173`
+
+## Deployment
+
+The project is deployed on Vercel.
+
+**Live URL:** https://restro-mavi.vercel.app
+
+## Author
+
+**Aman Kumar**
+
+- **GitHub:** [amanmavi707-arch](https://github.com/amanmavi707-arch)
+- **LinkedIn:** [Aman Kumar](https://www.linkedin.com/in/aman-kumar-2ab41838b/)
+
+---
+
+*Developed with React.js and Tailwind CSS.*
